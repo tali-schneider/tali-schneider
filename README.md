@@ -27,4 +27,7 @@ Founding team member at Sola Security, a cybersecurity startup. Led, owned, and 
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/tali-schneider-88b60455/) | [GitHub projects](https://github.com/tali-schneider?tab=repositories)
+<p>
+<a href="https://www.linkedin.com/in/tali-schneider-88b60455/"><img src="images/linkedin.png" height="44" alt="LinkedIn"></a>
+<a href="https://github.com/tali-schneider?tab=repositories"><img src="images/github.png" height="44" alt="GitHub projects"></a>
+</p>
