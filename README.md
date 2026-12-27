@@ -4,7 +4,7 @@
 
 Marketing Operations & GTM leader with extensive experience in cybersecurity and B2B SaaS, across PLG, SLG, and B2C. Specializes in building scalable GTM infrastructure, connecting strategy, systems, data, lifecycle programs, and AI-driven processes.
 
-Founding team member at Sola Security, a cybersecurity startup. Led, owned, and built the Marketing Operations & Automation function from the ground up, including strategy, process design, and hands-on implementation, in close partnership with RevOps, Sales, and Product. The result: consistent data across systems and a clear lead process from sign-up to sales handoff.
+Founding team member at Sola Security, a cybersecurity startup. Led, owned, and built the Marketing Operations & Automation function and the GTM infrastructure from the ground up, including strategy, process design, and hands-on implementation, in close partnership with RevOps, Sales, and Product. The result: consistent data across systems and a clear lead process from sign-up to sales handoff.
 
 ## Projects
 
